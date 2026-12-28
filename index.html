@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Arcangelo Frijia</title>
+<meta name="description" content="Portfolio di Arcangelo Frijia, tecnico chimico: progetti, esperienza, formazione, competenze e contatti.">
+<meta property="og:title" content="Arcangelo Frijia">
+<meta property="og:description" content="Tecnico chimico: progetti, esperienza e competenze.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<style>
+/* solfato di rame (dominante), zinco (supporto), rame (accento) */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101920);--ink:light-dark(#17212a,#e9eef1);--mut:light-dark(#53606a,#a5b2bb);--rule:light-dark(#d3d8da,#33424d);--zinc:light-dark(#efefec,#17232c);--blue:light-dark(#0b4a7d,#0a3a62);--link:light-dark(#0b5a9a,#7cc0f2);--cu:light-dark(#a9541f,#e39a68)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:52px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(44px,6vw,84px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.08;font-weight:600;letter-spacing:-.02em;margin-bottom:clamp(24px,3vw,40px);text-wrap:balance}
+h3{font-size:22px;line-height:1.25;font-weight:600;letter-spacing:-.01em}
+p{max-width:64ch}a{color:var(--link);text-underline-offset:3px}
+small,.s{font-size:14px;line-height:1.5;color:var(--mut)}
+button,a,input{outline-offset:3px}:focus-visible{outline:3px solid var(--cu)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--blue);color:#fff}
+nav{display:flex;gap:4px 22px;align-items:center;max-width:1160px;margin:auto;padding:4px 0;overflow-x:auto;scrollbar-width:none}
+.nv{position:sticky;top:0;z-index:10;background:var(--blue);padding:0 max(5vw,18px);border-bottom:1px solid #ffffff2e}.nv :focus-visible{outline-color:#fff;outline-offset:-3px}
+nav a{color:#fff;text-decoration:none;font-size:15px;line-height:44px;flex:none}nav a:hover{text-decoration:underline}nav{position:relative}#seg{position:absolute;left:0;bottom:4px;height:3px;width:0;background:#e2915a;opacity:0;pointer-events:none}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center;max-width:1160px;margin:auto;padding:clamp(28px,4vw,52px) 0 0}
+h1{font-size:clamp(38px,5vw,52px);line-height:1.04;font-weight:600;letter-spacing:-.025em}
+.hero p{font-size:18px;margin-top:18px;color:#e4eef6;max-width:44ch}
+.hero a{color:#fff;display:inline-block;padding:10px 0;margin-top:10px;font-weight:500}
+.lab{align-self:end}.lab svg{display:block;width:100%;height:auto}
+.lab text{font:500 22px "Libre Franklin",sans-serif;fill:#fff}
+.off{opacity:.16}.led{fill:#ffffff26;transition:fill .25s}.glow{opacity:0;transition:opacity .25s}
+.bench{background:light-dark(#dde1e2,#26343e);color:var(--ink);padding:16px max(5vw,18px)}
+.bench>div{max-width:1160px;margin:auto;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.seg{display:flex;align-items:center;gap:6px;font-size:15px}.seg span{margin-right:4px}
+.seg button{font:500 15px "Libre Franklin",sans-serif;min-width:44px;height:44px;padding:0 14px;border:1px solid light-dark(#8b969d,#6d7f8c);background:var(--bg);color:var(--ink);border-radius:3px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#esito{flex:1 1 320px;font-size:15.5px;line-height:1.45;font-weight:500}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="nv"><nav aria-label="Sezioni"><a href="#progetti">Progetti</a><a href="#esperienza">Esperienza</a><a href="#formazione">Formazione</a><a href="#competenze">Competenze</a><a href="#contatti">Contatti</a><i id="seg" aria-hidden="true"></i></nav></div>
+<header class="top" id="inizio">
+<div style="padding:0 max(5vw,18px)"><div class="hero">
+<div style="padding-bottom:clamp(8px,3vw,44px)">
+<h1>Arcangelo Frijia</h1>
+<p>Tecnico chimico con indirizzo in biotecnologie ambientali. Ho lavorato nei laboratori scolastici come docente e assistente tecnico, mi sono formato come operatore CNC e nel tempo libero studio elettronica, hardware e Linux.</p>
+<a href="#contatti">Scrivimi</a>
+</div>
+<div class="lab">
+<svg viewBox="0 -50 620 492" role="img" aria-label="Celle Daniell in serie collegate a un LED">
+<defs>
+<radialGradient id="gl"><stop offset="0" stop-color="var(--l,#ff4a3d)" stop-opacity=".85"/><stop offset="1" stop-color="var(--l,#ff4a3d)" stop-opacity="0"/></radialGradient>
+<linearGradient id="cs" x1="0" x2="1"><stop offset="0" stop-color="#1c86d3"/><stop offset="1" stop-color="#48b2f3"/></linearGradient>
+<linearGradient id="zn" x1="0" x2="1"><stop offset="0" stop-color="#8f999f"/><stop offset="1" stop-color="#d5dadd"/></linearGradient>
+<linearGradient id="cu" x1="0" x2="1"><stop offset="0" stop-color="#9c4f22"/><stop offset="1" stop-color="#e2915a"/></linearGradient>
+<g id="cell">
+<path d="M12 268H84V396H24Q12 396 12 384Z" fill="#dcebf3" opacity=".38"/>
+<path d="M94 268H166V384Q166 396 154 396H94Z" fill="url(#cs)"/>
+<rect x="36" y="200" width="20" height="166" fill="url(#zn)"/>
+<rect x="122" y="200" width="20" height="166" fill="url(#cu)"/>
+<rect x="94" y="268" width="72" height="98" fill="#2b95de" opacity=".32"/>
+<rect x="84" y="246" width="10" height="150" fill="#e9e4d8"/>
+<path d="M4 232Q12 234 12 244V384Q12 396 24 396H154Q166 396 166 384V244Q166 234 174 232" fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".85" stroke-linecap="round"/>
+<path d="M22 280V376" stroke="#fff" stroke-width="4" stroke-opacity=".4" stroke-linecap="round"/>
+</g>
+</defs>
+<circle class="glow" id="glow" cx="320" cy="66" r="115" fill="url(#gl)"/>
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round">
+<path d="M66 200V134H306V104"/>
+<path id="w" d="M352 200V160H334V104"/>
+<path id="j1" d="M152 200V182H266V200"/><path id="j2" class="off" d="M352 200V182H466V200" style="display:none"/>
+</g>
+<path class="led" id="led" d="M292 96V54Q292 26 320 26Q348 26 348 54V96Z" stroke="#fff" stroke-width="2.5"/>
+<rect x="286" y="94" width="68" height="11" rx="2" fill="#dfe8ee"/>
+<path d="M303 84V56" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<use href="#cell" x="20"/><use href="#cell" id="c2" x="220"/><use href="#cell" id="c3" class="off" x="420"/>
+<text x="50" y="218" text-anchor="end">Zn</text><text x="168" y="218">Cu</text>
+<text x="66" y="424" text-anchor="middle">ZnSO₄</text><text x="152" y="424" text-anchor="middle">CuSO₄</text>
+</svg>
+</div>
+</div></div>
+<div class="bench"><div>
+<div class="seg" id="sc" role="group" aria-label="Numero di celle"><span>Celle</span><button id="n1" data-n="1" aria-pressed="false">1</button><button id="n2" data-n="2" aria-pressed="true">2</button><button id="n3" data-n="3" aria-pressed="false">3</button></div>
+<div class="seg" id="sl" role="group" aria-label="Colore del LED"><span>LED</span><button id="lr" data-l="r" aria-pressed="true">Rosso</button><button id="lb" data-l="b" aria-pressed="false">Blu</button></div>
+<p id="esito" aria-live="polite">2 celle danno 2,20 V a vuoto. Il LED rosso ne chiede circa 1,8: si accende.</p>
+</div></div>
+</header>
+
+<style>
+.pj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(28px,5vw,72px);padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--rule)}
+.pj p{margin-top:12px}.pj .s{margin-top:14px}
+.fig{background:var(--zinc);padding:clamp(18px,2.4vw,28px);align-self:start}
+.val{display:flex;gap:10px 28px;flex-wrap:wrap}.val b{display:block;font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.2;font-variant-numeric:tabular-nums}
+.fig svg{display:block;width:100%;height:auto;margin:12px 0}.fig svg text{font:400 14px "Libre Franklin",sans-serif;fill:var(--mut)}
+input[type=range]{width:100%;height:44px;accent-color:var(--cu);margin:0}
+.br{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;font-size:14.5px}
+.br>span{padding:7px 8px 7px 0}.tr{position:relative;height:100%;display:flex;align-items:center}
+.tr i{display:block;height:20px;background:light-dark(#8a959c,#71828e)}.tr b{font-weight:500;padding-left:6px;background:var(--zinc);position:relative;z-index:1;font-size:14px}
+.tr::before,.tr::after{content:"";position:absolute;top:0;bottom:0;border-left:2px dashed #d8372b;left:45%}.tr::after{border-color:light-dark(#1f6fd0,#5fa8ff);left:75%}
+.th{position:relative;height:44px;font-size:14px;line-height:1.25}.th span:first-child{margin-left:-6px}.th span:last-child{margin-left:6px}.th span{position:absolute;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.st li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:14px;padding-bottom:18px;position:relative}
+.st li:last-child{padding-bottom:0}.st li::before{content:"";width:16px;height:16px;border-radius:50%;border:3px solid var(--link);margin-top:5px;background:var(--zinc);z-index:1}
+.st .ok::before{background:var(--link)}.st li:not(:last-child)::after{content:"";position:absolute;left:7px;top:12px;bottom:-8px;border-left:2px solid var(--link)}
+.st b{font-weight:600}.st span{display:block;color:var(--mut);font-size:15px}
+.pt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}.pt svg{max-width:170px;margin:0 0 10px}.pt .w{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:center}.pt b{display:block;font-weight:600}.pt span{display:block;font-size:14.5px;line-height:1.45;color:var(--mut)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--rule)}.two p{margin-top:12px}
+@media(max-width:760px){.pj,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section class="band" id="progetti"><div class="in">
+<h2>Progetti</h2>
+
+<article class="pj">
+<div><h3>Pila Daniell: dalla tensione all’energia</h3>
+<p>Un’esperienza pensata soprattutto per mostrare l’elettrochimica agli alunni.</p>
+<p>Analisi della cella zinco-rame con l’equazione di Nernst: come cambia la forza elettromotrice al variare delle concentrazioni e quanta energia libera di Gibbs corrisponde a quella tensione.</p>
+<p>Le mie misure hanno dato tra 1,09 e 1,11 V, in linea con il valore teorico di 1,10 V.</p>
+<p>Sposta il cursore per cambiare il rapporto tra gli ioni zinco e rame: più zinco si accumula in soluzione, più la tensione scende.</p>
+<p class="s">La fascia indica le misure. La curva è teorica, a 25 °C, calcolata con E°&nbsp;=&nbsp;1,10&nbsp;V e n&nbsp;=&nbsp;2.</p></div>
+<div class="fig">
+<div class="val"><div><small>Tensione</small><b id="ve">1,100 V</b></div><div><small>Energia di Gibbs</small><b id="vg">−212,3 kJ/mol</b></div></div>
+<svg viewBox="0 0 360 190" role="img" aria-label="Tensione della cella in funzione del rapporto tra concentrazioni">
+<g stroke="var(--rule)"><path d="M46 20H350M46 85H350M46 150H350"/></g>
+<text x="0" y="25">1,20 V</text><text x="0" y="90">1,10 V</text><text x="0" y="155">1,00 V</text>
+<rect x="46" y="78.5" width="304" height="13" fill="var(--cu)" opacity=".28"/><text x="350" y="71" text-anchor="end">misure: 1,09–1,11 V</text>
+<path d="M56 27.3L340 142.7" stroke="var(--link)" stroke-width="3" fill="none"/>
+<path id="dl" d="M198 85V150" stroke="var(--cu)" stroke-width="2" stroke-dasharray="4 4"/>
+<circle id="dp" cx="198" cy="85" r="8" fill="var(--cu)"/>
+<text x="56" y="176">più rame</text><text x="340" y="176" text-anchor="end">più zinco</text>
+</svg>
+<label for="q" class="s">Rapporto [Zn²⁺] / [Cu²⁺]: <b id="vq">1</b></label>
+<input id="q" type="range" min="-3" max="3" step="0.1" value="0">
+</div>
+</article>
+
+<article class="pj">
+<div><h3>Colture microbiologiche: vedere i batteri crescere</h3>
+<p>Nell’anno scolastico 2025-26, come docente, ho svolto colture microbiologiche per mostrare agli studenti la proliferazione batterica.</p>
+<p>Ho prelevato i campioni da mani pulite, mani sporche, bagno, maniglia e suolo, con bastoncini cotonati inumiditi con acqua deionizzata. Ho seminato per striscio su agar arricchito con gelatina animale, lavorando sotto il becco Bunsen.</p>
+<p>Senza incubatore, le piastre sono rimaste sotto cappa a 20–24 °C e le abbiamo osservate dopo due e dopo quattro settimane. Alla fine le ho trattate per tre giorni con ipoclorito di sodio e smaltite nei rifiuti dedicati.</p>
+<p>Ho commentato l’andamento insieme agli studenti, guidandoli a interpretare ciò che vedevano sulle piastre.</p>
+<p class="s">Disegni illustrativi basati sulle osservazioni a occhio, non fotografie né conteggi.</p></div>
+<div class="fig"><ul class="pt">
+<li><svg id="p1" viewBox="0 0 120 120" aria-hidden="true"></svg><b>Mani pulite</b><span>Colonie molto piccole e poco dense</span></li>
+<li><svg id="p2" viewBox="0 0 120 120" aria-hidden="true"></svg><b>Mani sporche</b><span>Colonie varie, diverse per dimensione e densità</span></li>
+<li><svg id="p5" viewBox="0 0 120 120" aria-hidden="true"></svg><b>Maniglia</b><span>Simile alle mani sporche, con qualche colonia leggermente più densa</span></li>
+<li><svg id="p3" viewBox="0 0 120 120" aria-hidden="true"></svg><b>Bagno</b><span>Crescita così fitta da sembrare quasi omogenea</span></li>
+<li class="w"><svg id="p4" viewBox="0 0 120 120" aria-hidden="true"></svg><div><b>Suolo</b><span>Poca crescita: una sola popolazione giallastra, forse muffa</span></div></li>
+</ul></div>
+</article>
+
+<article class="pj">
+<div><h3>LED e batterie: quando si accende la luce</h3>
+<p>Prove pratiche per capire da quale tensione un LED inizia a condurre, alimentandolo con batterie di chimica diversa.</p>
+<p>Il principio è una soglia: se la batteria resta sotto, il LED non si accende. Per superarla servono più celle in serie o una chimica con tensione maggiore.</p>
+<p class="s">Il grafico riporta tensioni nominali e soglie tipiche di riferimento, non le misure delle prove.</p></div>
+<div class="fig">
+<div class="br"><span></span><div class="th"><span style="left:45%">LED rosso<br>1,8 V</span><span style="left:75%">LED blu<br>3,0 V</span></div></div>
+<div id="bars"></div>
+</div>
+</article>
+
+<article class="pj">
+<div><h3>Un display USB fatto funzionare su Linux</h3>
+<p>Il dissipatore a liquido Sudokoo Energlo 240 ha uno schermo sulla pompa che si spegneva appena partiva Linux. Ho registrato la sua comunicazione USB e da quei dati è stato generato uno script: ora il display funziona su Arch Linux già dall’avvio del kernel.</p>
+<p>È un lavoro di metodo: osservare il dispositivo, registrare i dati e ricavarne le regole.</p></div>
+<div class="fig"><ol class="st">
+<li class="ok"><div><b>Registrare il traffico USB</b><span>Catture con Wireshark all’avvio e con usbmon</span></div></li>
+<li class="ok"><div><b>Identificare il dispositivo</b><span>«SK ENERGLO», periferica HID, ID 381c:0005</span></div></li>
+<li class="ok"><div><b>Attivare il display</b><span>Script generato dai dati catturati, senza altri accorgimenti</span></div></li>
+</ol></div>
+</article>
+
+<div class="two">
+<article><h3>Dimensionamento fotovoltaico</h3>
+<p>Prove teoriche sul dimensionamento di un impianto a pannelli fotovoltaici, svolte come studio personale.</p></article>
+<article><h3>Hardware e PC desktop</h3>
+<p>Sono appassionato di hardware: mi occupo del montaggio di PC desktop e della loro configurazione, soprattutto con Linux.</p></article>
+</div>
+</div></section>
+
+<style>
+.gz{background:var(--zinc)}
+.rw{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 40px;padding:26px 0;border-top:1px solid light-dark(#cfd2d0,#33424d)}
+.rw>time,.rw>.d{font-weight:500;color:var(--cu);font-size:16px;line-height:1.7}
+.rw p{margin-top:4px}.rw ul{margin-top:12px}.rw li,.sk li{padding-left:18px;position:relative;max-width:66ch}.rw li+li{margin-top:6px}
+.rw li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:2px;background:var(--cu)}
+.rw .o{color:var(--mut)}
+@media(max-width:640px){.rw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band gz" id="esperienza"><div class="in">
+<h2>Esperienza lavorativa</h2>
+<div class="rw"><div class="d">Ott – nov 2026</div><div><h3>Assistente tecnico di chimica</h3><p class="o">I.I.S. Bodoni Paravia, Torino</p>
+<ul><li>Ho preparato soluzioni a titolo noto, diluizioni e reagenti.</li><li>Ho organizzato l’inventario di laboratorio con Excel e Google Fogli.</li><li>Ho gestito stoccaggio dei reagenti, rifiuti chimici e DPI.</li><li>Ho curato manutenzione e taratura degli strumenti, gestione e pulizia del laboratorio.</li><li>Ho dato supporto tecnico ai docenti e fornito agli studenti materiali e utensili.</li></ul></div></div>
+<div class="rw"><div class="d">Nov 2025 – giu 2026</div><div><h3>Docente pratico di chimica e microbiologia</h3><p class="o">I.I.S. Aldo Moro, Rivarolo Canavese (TO)</p>
+<ul><li>Ho guidato le classi nel lavoro di laboratorio, con protocolli di sicurezza rigorosi e attività pratiche.</li><li>Ho redatto e applicato PDP e PEI, adattando i contenuti alle esigenze di ogni studente.</li><li>Ho sviluppato progetti con i colleghi, centrati sul metodo scientifico applicato alla pratica.</li></ul></div></div>
+<div class="rw"><div class="d">Gen – mag 2018</div><div><h3>Alternanza scuola-lavoro in caseificio</h3><p class="o">Caseificio Brizzi, Curinga (CZ)</p>
+<ul><li>Tracciabilità dalle materie prime al prodotto finito.</li><li>Gestione e tabulazione in Excel dei dati sulle materie prime.</li><li>Protocolli HACCP, con attenzione a sicurezza e sostenibilità ambientale.</li></ul></div></div>
+</div></section>
+
+<section class="band" id="formazione"><div class="in">
+<h2>Formazione e attestati</h2>
+<div class="rw"><div class="d">Dic 2026</div><div><h3>ISO 9001:2026, Quality Management System – Lead Auditor</h3><p class="o">Occam Consult su Udemy, corso di 6 ore</p><p>Requisiti della norma e conduzione degli audit dei sistemi di gestione per la qualità. <a href="https://ude.my/UC-a9436075-e37c-43ae-a080-42a25f9c5325" rel="noopener">Verifica l’attestato</a></p></div></div>
+<div class="rw"><div class="d">Mag 2026</div><div><h3>Intelligenza artificiale per docenti</h3><p class="o">Vargiu Scuola</p><p>NotebookLM per creare slide, video e immagini; chatbot per velocizzare i processi ripetitivi; AI Act europeo.</p></div></div>
+<div class="rw"><div class="d">Lug 2025</div><div><h3>Operatore CNC, attestato Forma.Temp</h3><p class="o">Fondazione Augurusa VirtusLab – Randstad Italia, Filogaso (VV)</p><p>Tornitura e fresatura a controllo numerico: G-code ISO, cicli fissi Siemens, CAD/CAM con FreeCAD, Fusion 360 ed eCAM v5.</p></div></div>
+<div class="rw"><div class="d">Mag 2024</div><div><h3>EIPASS Standard, competenze digitali</h3><p class="o">Certipass</p><p>Livello intermedio secondo il DigComp 2.2: rete, sicurezza informatica, testi, fogli di calcolo e presentazioni.</p></div></div>
+<div class="rw"><div class="d">2020 – 2024</div><div><h3>Chimica e Tecnologie Farmaceutiche, studi parziali</h3><p class="o">Università della Calabria</p><p>Analisi dei medicinali, estrazione di prodotti naturali da matrici vegetali, spettroscopia NMR, sintesi e quantificazione di principi attivi.</p></div></div>
+<div class="rw"><div class="d">2015 – 2020</div><div><h3>Diploma tecnico in Chimica, materiali e biotecnologie</h3><p class="o">Polo Tecnologico “Carlo Rambaldi”, Lamezia Terme (CZ)</p><p>Articolazione Biotecnologie ambientali, voto 86/100.</p></div></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:34px 36px}
+.sk h3{padding-bottom:12px;border-bottom:3px solid var(--cu);margin-bottom:12px}.sk li{padding:5px 0}
+.end{background:var(--blue);color:#fff}.end h2{margin-bottom:16px}.end p{color:#e4eef6}
+.ml{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin:24px 0}
+.ml a{color:#fff;font-size:clamp(19px,3.4vw,30px);font-weight:600;overflow-wrap:anywhere}
+.ml button{font:500 16px "Libre Franklin",sans-serif;height:46px;padding:0 20px;background:#fff;color:#0b4a7d;border:0;border-radius:3px;cursor:pointer}
+.end :focus-visible,.top :focus-visible{outline-color:#fff}.bench :focus-visible{outline-color:var(--cu)}
+</style>
+<section class="band gz" id="competenze"><div class="in">
+<h2>Competenze</h2>
+<div class="sk">
+<div><h3>Laboratorio</h3><ul><li>Soluzioni a titolo noto, diluizioni e reagenti</li><li>Inventario e gestione del laboratorio</li><li>Manutenzione e taratura degli strumenti</li><li>Spettrofotometro e NMR</li><li>pHmetro e vetreria</li><li>Microscopio ottico e 3D</li><li>Soxhlet e rotavapor</li><li>Strumentazione e piastre per colture cellulari</li></ul></div>
+<div><h3>Qualità e sicurezza</h3><ul><li>Requisiti ISO 9001:2026</li><li>Protocolli HACCP</li><li>Tracciabilità di filiera</li><li>Sicurezza in laboratorio e DPI</li><li>Stoccaggio dei reagenti</li><li>Gestione dei rifiuti chimici</li></ul></div>
+<div><h3>Meccanica e CNC</h3><ul><li>Tornio e fresa CNC</li><li>G-code, SinuTrain, FANUC</li><li>FreeCAD e Autodesk Fusion</li><li>Micrometro e calibro</li></ul></div>
+<div><h3>Informatica</h3><ul><li>Excel, Google Fogli, Word, PowerPoint, Teams</li><li>Linux (Fedora, Arch)</li><li>Analisi USB con Wireshark</li><li>Montaggio di PC desktop</li><li>Strumenti di IA generativa</li></ul></div>
+</div>
+<p style="margin-top:34px"><b>Lingue:</b> italiano madrelingua, inglese intermedio.</p>
+</div></section>
+</main>
+
+<footer class="band end" id="contatti"><div class="in">
+<h2>Contatti</h2>
+<p>Vivo in provincia di Torino e ho la patente B. Per un colloquio o una domanda sui progetti, scrivimi via email.</p>
+<div class="ml"><a href="mailto:arcafrijia015@gmail.com">arcafrijia015@gmail.com</a><button id="cp" type="button">Copia indirizzo</button></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),f=(x,d)=>x.toFixed(d).replace('.',',').replace('-','−');
+// barra: scorre e sposta la linea in proporzione allo scorrimento della pagina
+const nav=document.querySelector('nav'),voci=[...nav.querySelectorAll('a')],seg=$('seg');
+let tappe=[],attesa=0,att=-2;
+const misura=()=>{
+  const max=document.documentElement.scrollHeight-innerHeight;
+  tappe=voci.map(a=>({x:a.offsetLeft,w:a.offsetWidth,y:Math.min(max,document.querySelector(a.hash).getBoundingClientRect().top+scrollY-52)}));
+  barra();
+};
+const barra=()=>{
+  attesa=0;
+  const y=scrollY,tratto=innerHeight*.75;let i=-1;
+  while(i<tappe.length-1&&y>=tappe[i+1].y-1)i++;
+  // quanto la sezione successiva è già entrata nello schermo, da 0 a 1
+  const da=tappe[Math.max(i,0)],a=tappe[Math.min(i+1,tappe.length-1)],inizio=Math.max(i<0?0:da.y,a.y-tratto);
+  const k=i===tappe.length-1?0:Math.min(1,Math.max(0,(y-inizio)/Math.max(1,a.y-inizio)));
+  const x=da.x+(a.x-da.x)*k,w=da.w+(a.w-da.w)*k;
+  seg.style.transform=`translateX(${x}px)`;seg.style.width=w+'px';seg.style.opacity=i<0?k:1;
+  nav.scrollLeft=x+w/2-nav.clientWidth/2;
+  if(i!==att){att=i;voci.forEach((v,j)=>j===i?v.setAttribute('aria-current','true'):v.removeAttribute('aria-current'))}
+};
+addEventListener('scroll',()=>{attesa||(attesa=requestAnimationFrame(barra))},{passive:true});
+addEventListener('resize',misura);
+const roBarra=new ResizeObserver(misura);roBarra.observe(document.body);roBarra.observe(voci[0]);
+// celle e LED
+let n=2,l='r';
+const L={r:['rosso',1.8,'1,8','#ff4a3d'],b:['blu',3,'3,0','#4d8dff']};
+const W={1:'M152 200V160H334V104',2:'M352 200V160H334V104',3:'M552 200V160H334V104'};
+const cella=()=>{
+  const v=n*1.1,[nome,s,st,c]=L[l],on=v>=s;
+  $('w').setAttribute('d',W[n]);
+  $('j1').style.display=n>1?'':'none';$('j2').style.display=n>2?'':'none';$('j2').classList.remove('off');
+  $('c2').classList.toggle('off',n<2);$('c3').classList.toggle('off',n<3);
+  document.querySelector('.lab svg').style.setProperty('--l',c);
+  $('glow').style.opacity=on?1:0;$('led').style.fill=on?c:'';
+  $('esito').textContent=`${n===1?'1 cella dà':n+' celle danno'} ${f(v,2)} V a vuoto. Il LED ${nome} ne chiede circa ${st}: `+(on?(v-s>1?'si accende, ma serve una resistenza in serie.':'si accende.'):'resta spento.');
+  for(const b of $('sc').querySelectorAll('button'))b.setAttribute('aria-pressed',+b.dataset.n===n);
+  for(const b of $('sl').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.l===l);
+};
+$('sc').addEventListener('click',e=>{const b=e.target.closest('button');if(b){n=+b.dataset.n;cella()}});
+$('sl').addEventListener('click',e=>{const b=e.target.closest('button');if(b){l=b.dataset.l;cella()}});
+cella();
+// Nernst: E = E° − (0,05916/n)·log10 Q ; ΔG = −nFE
+const nernst=()=>{
+  const x=+$('q').value,E=1.1-0.05916/2*x,Q=10**x,cx=198+x*142/3,cy=85-(E-1.1)*650;
+  $('ve').textContent=f(E,3)+' V';$('vg').textContent=f(-2*96.485*E,1)+' kJ/mol';
+  $('vq').textContent=Q>=10?Math.round(Q).toLocaleString('it-IT'):f(Q,Q<.1?3:Q<1?2:1).replace(/,0+$/,'');
+  $('dp').setAttribute('cx',cx);$('dp').setAttribute('cy',cy);$('dl').setAttribute('d',`M${cx} ${cy}V150`);
+};
+$('q').addEventListener('input',nernst);nernst();
+// batterie, scala 0–4 V
+$('bars').innerHTML=[['Daniell',1.1],['NiMH',1.2],['Alcalina',1.5],['LiFePO₄',3.2],['Ioni di litio',3.6]].map(([a,v])=>`<div class="br"><span>${a}</span><div class="tr"><i style="width:${v/4*100}%"></i><b>${f(v,1)}</b></div></div>`).join('');
+// piastre: punti pseudo-casuali ma sempre uguali
+const piastra=(id,seme,N,dist,raggio,col)=>{
+  let k=seme;const rnd=()=>(k=(k*16807)%2147483647)/2147483647,pt=[];
+  for(let i=0;i<6000&&pt.length<N;i++){const a=rnd()*6.283,d=Math.sqrt(rnd())*45,x=60+d*Math.cos(a),y=60+d*Math.sin(a),q=raggio(rnd());
+    if(Math.hypot(x-60,y-60)+q<47&&pt.every(o=>Math.hypot(o[0]-x,o[1]-y)>o[2]+q+dist))pt.push([x,y,q,col[Math.floor(rnd()*col.length)]])}
+  $(id).innerHTML='<circle cx="60" cy="60" r="57" fill="#ffffff" stroke="#8d989f" stroke-width="2"/><circle cx="60" cy="60" r="51" fill="#dfc98c" stroke="#b9a25f"/>'+pt.map(o=>`<circle cx="${o[0].toFixed(1)}" cy="${o[1].toFixed(1)}" r="${o[2].toFixed(1)}" fill="${o[3]}" stroke="#8a7336" stroke-opacity=".45" stroke-width=".6"/>`).join('');
+};
+piastra('p1',11,16,4,()=>1.3,['#fffaf0']);
+piastra('p2',29,46,.6,u=>1.2+u*u*7,['#fffaf0','#f3e3c3','#e8b27a','#fff4d6']);
+piastra('p5',83,58,.4,u=>1.4+u*u*7.4,['#fffaf0','#f3e3c3','#e8b27a','#fff4d6']);
+piastra('p3',47,420,.1,()=>1.7,['#fffaf0']);
+piastra('p4',5,0,0,()=>1,['#fff']);
+$('p4').innerHTML+='<circle cx="72" cy="50" r="15" fill="#e8c21c" opacity=".35"/><circle cx="72" cy="50" r="11" fill="#e3bb12" opacity=".7"/><circle cx="71" cy="49" r="5.5" fill="#c99a06"/>';
+$('cp').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('arcafrijia015@gmail.com');b.textContent='Copiato'}catch{b.textContent='Copia non riuscita'}setTimeout(()=>b.textContent='Copia indirizzo',2000)});
+}
+</script>
+</body>
+</html>
